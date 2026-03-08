@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+backend/.env
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+
+# Build output
+dashboard/dist/
+.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Reports (generated at runtime)
+backend/reports/
+
+# Captures
+backend/captures/
